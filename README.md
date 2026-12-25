@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I'm Bilal
 
-<!--
-**BILAL0SAAD/BILAL0SAAD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer from Damascus. I build production backends in .NET and the Angular front ends that run on them.
 
-Here are some ideas to get you started:
+Currently a software engineer at **PAL4IT**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack
+
+- **Backend** — C# · ASP.NET Core 9 · Entity Framework Core · SQL Server · Redis · Elasticsearch
+- **Frontend** — Angular · TypeScript · React · React Native
+- **Also** — Hangfire · SignalR · Serilog · FluentValidation · AutoMapper · MailKit
+
+### What I've built
+
+**[TaskManager](https://github.com/BILAL0SAAD/TaskManager)** — a task management API on .NET 9. Around 9,500 lines of C# across 71 files: JWT authentication, background jobs through Hangfire, full-text search with Elasticsearch, Redis caching, real-time notifications over SignalR, and transactional email with MailKit.
+
+**[SportyZone](https://github.com/BILAL0SAAD/sportyzone-mobile-app)** — a React Native app for booking sports facilities.
+
+**[Portfolio](https://github.com/BILAL0SAAD/MY-portfolio)** — my personal site.
+
+### Contact
+
+belalsaad2001@gmail.com
