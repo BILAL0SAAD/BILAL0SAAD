@@ -26,6 +26,9 @@ A task management REST API on .NET 9. Around 9,500 lines across 71 files: JWT au
 **[Sports Facility Booking API](https://github.com/BILAL0SAAD/sports-app-backend)** — `Node · Express`
 The largest thing I've built. 28 route modules and 30 Sequelize models covering clubs, fields, reservations, tournaments, teams and lineups — with Stripe payments, in-app wallets, a transaction ledger, configurable refund policies and five scheduled jobs. Tested with Jest and load-tested with Artillery.
 
+**[SportyZone](https://github.com/BILAL0SAAD/sportyzone-mobile-app)** — `React Native`
+The mobile client for that API. Stadium discovery and booking, team management with a drag-and-drop formation editor, a social layer for following players and clubs, and Stripe checkout.
+
 **[School Management API](https://github.com/BILAL0SAAD/school-management-api)** — `C#`
 A .NET 9 solution split into Core, Data, Services and WebAPI. The interesting part is authorisation: rather than role checks, every endpoint declares the permission it needs, and a custom action filter resolves the caller's role to its permission set at request time.
 
@@ -34,9 +37,6 @@ Standalone components, lazy-loaded routes, Firebase auth with a guest mode, ligh
 
 **[Wedding Halls](https://github.com/BILAL0SAAD/wedding-halls-app)** — `React Native`
 A bilingual venue booking app, English and Arabic with full RTL. Expo Router with typed routes, NativeWind, and Zustand persisted through AsyncStorage. Browse, filter, compare packages, book a date.
-
-**[SportyZone](https://github.com/BILAL0SAAD/sportyzone-mobile)** — `React Native`
-Sports field booking on Expo 54 and React 19. Firebase Auth with Google sign-in, Supabase, Redux Toolkit, TanStack Query, and an interface that runs in two languages.
 
 ---
 
