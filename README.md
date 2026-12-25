@@ -4,7 +4,6 @@ Software engineer in Damascus. I build backends in .NET and the front ends that 
 
 Most of what I enjoy is the part users never see: how a service is laid out, where the cache sits, what happens when a background job fails at three in the morning.
 
-**Open to opportunities in Canada.**
 
 ---
 
